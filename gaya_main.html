@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gaya Permainan Sepak Bola</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#2e7d32;
+    color:#333;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+header{
+    background:#1a237e;
+    color:white;
+    padding:25px;
+    text-align:center;
+}
+
+nav{
+    background:#fffdd0;
+    padding:15px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:black;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#1a237e;
+}
+
+.container{
+    width:100%;
+    max-width:1100px;
+    margin:auto;
+    padding:20px;
+}
+
+.content{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.content h1{
+    text-align:center;
+    color:#1a237e;
+    margin-bottom:25px;
+}
+
+.gaya{
+    background:#f8f9fa;
+    border-left:6px solid #1a237e;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+}
+
+.gaya h2{
+    color:#1a237e;
+    margin-bottom:10px;
+}
+
+.gaya h3{
+    margin-top:10px;
+    margin-bottom:5px;
+}
+
+.gaya p,
+.gaya li{
+    line-height:1.8;
+}
+
+.gaya ul{
+    margin-left:20px;
+}
+
+footer{
+    background:#fffdd0;
+    text-align:center;
+    padding:20px;
+    margin-top:auto;
+}
+
+@media(max-width:768px){
+    nav ul{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>⚽ Gaya Permainan Sepak Bola ⚽</h1>
+    <p>Mengenal berbagai strategi dan filosofi permainan sepak bola</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="formasi.html">Formasi</a></li>
+        <li><a href="gaya_main.html">Gaya Permainan</a></li>
+        <li><a href="posisi.html">Posisi Pemain</a></li>
+        <li><a href="developer.html">Developer</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+    <div class="content">
+
+        <h1>⚽ Gaya Permainan dalam Sepak Bola</h1>
+
+        <div class="gaya">
+            <h2>⚽ Tiki-Taka</h2>
+            <p>
+                Tiki-Taka adalah gaya permainan yang mengandalkan umpan-umpan pendek
+                dan penguasaan bola. Tujuannya adalah membuat lawan kesulitan merebut
+                bola dan membuka ruang untuk menyerang.
+            </p>
+
+            <h3>Ciri-ciri:</h3>
+            <ul>
+                <li>Umpan pendek cepat</li>
+                <li>Penguasaan bola tinggi</li>
+                <li>Pergerakan tanpa bola aktif</li>
+            </ul>
+
+            <p><b>Contoh tim:</b> FC Barcelona dan Timnas Spanyol.</p>
+        </div>
+
+        <div class="gaya">
+            <h2>⚡ Gegenpressing</h2>
+            <p>
+                Gegenpressing adalah strategi yang langsung menekan lawan setelah
+                kehilangan bola. Tujuannya adalah merebut bola kembali secepat mungkin.
+            </p>
+
+            <h3>Ciri-ciri:</h3>
+            <ul>
+                <li>Tekanan tinggi</li>
+                <li>Intensitas tinggi</li>
+                <li>Membutuhkan stamina yang baik</li>
+            </ul>
+
+            <p><b>Contoh tim:</b> Liverpool.</p>
+        </div>
+
+        <div class="gaya">
+            <h2>🚀 Counter Attack</h2>
+            <p>
+                Counter Attack atau serangan balik adalah strategi menyerang dengan
+                cepat setelah merebut bola dari lawan.
+            </p>
+
+            <h3>Ciri-ciri:</h3>
+            <ul>
+                <li>Bertahan lebih dulu</li>
+                <li>Menyerang dengan cepat</li>
+                <li>Memanfaatkan kecepatan pemain depan</li>
+            </ul>
+
+            <p><b>Contoh tim:</b> Real Madrid.</p>
+        </div>
+
+        <div class="gaya">
+            <h2>🎯 Possession Game</h2>
+            <p>
+                Possession Game berfokus pada penguasaan bola untuk mengontrol jalannya
+                pertandingan dan mengurangi peluang lawan menguasai bola.
+            </p>
+
+            <h3>Ciri-ciri:</h3>
+            <ul>
+                <li>Banyak operan</li>
+                <li>Mengontrol tempo permainan</li>
+                <li>Menjaga penguasaan bola</li>
+            </ul>
+
+            <p><b>Contoh tim:</b> Manchester City.</p>
+        </div>
+
+        <div class="gaya">
+            <h2>🚌 Park The Bus</h2>
+            <p>
+                Park The Bus adalah strategi yang sangat defensif. Hampir seluruh
+                pemain berada di area pertahanan sendiri untuk menghalau serangan lawan.
+            </p>
+
+            <h3>Ciri-ciri:</h3>
+            <ul>
+                <li>Banyak pemain bertahan</li>
+                <li>Sulit ditembus lawan</li>
+                <li>Mengandalkan serangan balik</li>
+            </ul>
+
+            <p><b>Contoh pelatih:</b> José Mourinho.</p>
+        </div>
+
+        <div class="gaya">
+            <h2>🔥 High Pressing</h2>
+            <p>
+                High Pressing adalah strategi menekan lawan sejak dari area
+                pertahanannya sendiri.
+            </p>
+
+            <h3>Ciri-ciri:</h3>
+            <ul>
+                <li>Menekan sejak depan</li>
+                <li>Memaksa lawan melakukan kesalahan</li>
+                <li>Membutuhkan stamina tinggi</li>
+            </ul>
+
+            <p><b>Contoh tim:</b> Arsenal dan Liverpool.</p>
+        </div>
+
+        <div class="gaya">
+            <h2>🛡️ Low Block</h2>
+            <p>
+                Low Block adalah strategi bertahan dengan garis pertahanan rendah
+                dan rapat di dekat gawang sendiri.
+            </p>
+
+            <h3>Ciri-ciri:</h3>
+            <ul>
+                <li>Fokus bertahan</li>
+                <li>Menutup ruang lawan</li>
+                <li>Menunggu kesempatan serangan balik</li>
+            </ul>
+
+            <p>
+                <b>Contoh:</b> Banyak digunakan tim yang menghadapi lawan lebih kuat.
+            </p>
+        </div>
+
+        <div class="gaya">
+            <h2>🌊 Wing Play</h2>
+            <p>
+                Wing Play adalah gaya permainan yang memanfaatkan kedua sisi lapangan
+                untuk menyerang.
+            </p>
+
+            <h3>Ciri-ciri:</h3>
+            <ul>
+                <li>Serangan dari sayap</li>
+                <li>Banyak crossing ke kotak penalti</li>
+                <li>Mengandalkan pemain sayap cepat</li>
+            </ul>
+
+            <p><b>Contoh tim:</b> Manchester United.</p>
+        </div>
+
+        <div class="gaya">
+            <h2>⚔️ Direct Football</h2>
+            <p>
+                Direct Football adalah permainan yang lebih mengutamakan umpan
+                panjang ke depan daripada banyak operan pendek.
+            </p>
+
+            <h3>Ciri-ciri:</h3>
+            <ul>
+                <li>Umpan jauh</li>
+                <li>Serangan cepat</li>
+                <li>Cocok untuk striker yang kuat secara fisik</li>
+            </ul>
+        </div>
+
+        <div class="gaya">
+            <h2>🎨 Total Football</h2>
+            <p>
+                Total Football adalah gaya permainan di mana hampir semua pemain
+                dapat bertukar posisi selama pertandingan berlangsung.
+            </p>
+
+            <h3>Ciri-ciri:</h3>
+            <ul>
+                <li>Fleksibel</li>
+                <li>Pemain harus serba bisa</li>
+                <li>Pergerakan sangat dinamis</li>
+            </ul>
+
+            <p><b>Contoh tim:</b> Timnas Belanda.</p>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Web Sepak Bola | Dibuat oleh Zaky</p>
+</footer>
+
+</body>
+</html>

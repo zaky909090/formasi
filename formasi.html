@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formasi Sepak Bola</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#2e7d32;
+    color:#333;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+header{
+    background:#1a237e;
+    color:white;
+    padding:25px;
+    text-align:center;
+}
+
+header h1{
+    margin-bottom:10px;
+}
+
+nav{
+    background:#fffdd0;
+    padding:15px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+nav a{
+    display:block;
+    padding:8px 12px;
+    border-radius:8px;
+    color:black;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    background:#1a237e;
+    color:white;
+}
+
+.container{
+    width:100%;
+    max-width:1100px;
+    margin:auto;
+    padding:20px;
+}
+
+.content{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.content h2{
+    text-align:center;
+    color:#1a237e;
+    margin-bottom:20px;
+}
+
+.formasi{
+    background:#f8f9fa;
+    border-left:6px solid #1a237e;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+}
+
+.formasi h1{
+    color:#1a237e;
+    margin-bottom:10px;
+    font-size:30px;
+}
+
+.formasi p{
+    line-height:1.8;
+    text-align:justify;
+}
+
+footer{
+    background:#fffdd0;
+    text-align:center;
+    padding:20px;
+    margin-top:auto;
+}
+
+/* Tablet */
+@media (max-width:768px){
+
+    header h1{
+        font-size:28px;
+    }
+
+    header p{
+        font-size:14px;
+    }
+
+    nav ul{
+        flex-direction:column;
+        align-items:center;
+        gap:10px;
+    }
+
+    .container{
+        padding:15px;
+    }
+
+    .content{
+        padding:20px;
+    }
+
+    .formasi h1{
+        font-size:24px;
+    }
+
+    .formasi p{
+        font-size:15px;
+    }
+}
+
+/* HP */
+@media (max-width:480px){
+
+    header{
+        padding:20px 10px;
+    }
+
+    header h1{
+        font-size:24px;
+    }
+
+    header p{
+        font-size:13px;
+    }
+
+    nav{
+        padding:10px;
+    }
+
+    nav ul{
+        gap:8px;
+    }
+
+    nav a{
+        width:100%;
+        text-align:center;
+        font-size:14px;
+    }
+
+    .container{
+        padding:10px;
+    }
+
+    .content{
+        padding:15px;
+        border-radius:10px;
+    }
+
+    .content h2{
+        font-size:22px;
+    }
+
+    .formasi{
+        padding:15px;
+    }
+
+    .formasi h1{
+        font-size:20px;
+    }
+
+    .formasi p{
+        font-size:14px;
+        line-height:1.7;
+    }
+
+    footer{
+        font-size:13px;
+        padding:15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>⚽ Formasi Sepak Bola ⚽</h1>
+    <p>Belajar berbagai formasi dalam sepak bola modern</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="formasi.html">Formasi</a></li>
+        <li><a href="gaya_main.html">Gaya Permainan</a></li>
+        <li><a href="posisi.html">Posisi Pemain</a></li>
+        <li><a href="developer.html">Developer</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+    <div class="content">
+
+        <h2>Macam-Macam Formasi Sepak Bola</h2>
+
+        <div class="formasi">
+            <h1>4-3-3</h1>
+            <p>
+                Formasi 4-3-3 merupakan salah satu formasi paling populer dalam sepak bola modern.
+                Formasi ini menggunakan 4 bek, 3 gelandang, dan 3 penyerang.
+                Kelebihannya adalah keseimbangan antara menyerang dan bertahan serta sangat efektif
+                untuk melakukan pressing tinggi.
+            </p>
+        </div>
+
+        <div class="formasi">
+            <h1>4-4-2</h1>
+            <p>
+                Formasi klasik yang menggunakan 4 bek, 4 gelandang, dan 2 penyerang.
+                Formasi ini sangat populer pada era 1990-an hingga awal 2000-an karena
+                memberikan keseimbangan dan organisasi pertahanan yang baik.
+            </p>
+        </div>
+
+        <div class="formasi">
+            <h1>3-4-3</h1>
+            <p>
+                Formasi ini menggunakan 3 bek, 4 gelandang, dan 3 penyerang.
+                Cocok untuk tim yang ingin bermain menyerang dan menguasai bola.
+                Saat menyerang dapat berubah menjadi 3-2-5 dan saat bertahan menjadi 5-2-3.
+            </p>
+        </div>
+
+        <div class="formasi">
+            <h1>4-2-3-1</h1>
+            <p>
+                Salah satu formasi paling populer saat ini. Menggunakan 4 bek,
+                2 gelandang bertahan, 3 gelandang serang, dan 1 penyerang.
+                Formasi ini memberikan keseimbangan yang sangat baik antara bertahan
+                dan menyerang.
+            </p>
+        </div>
+
+        <div class="formasi">
+            <h1>4-1-4-1</h1>
+            <p>
+                Menggunakan satu gelandang bertahan yang melindungi lini belakang
+                dan empat gelandang di depannya. Cocok untuk tim yang ingin
+                menguasai lini tengah.
+            </p>
+        </div>
+
+        <div class="formasi">
+            <h1>4-5-1</h1>
+            <p>
+                Menempatkan lima pemain di lini tengah untuk meningkatkan
+                penguasaan bola dan membantu pertahanan. Serangan biasanya
+                bertumpu pada satu striker utama.
+            </p>
+        </div>
+
+        <div class="formasi">
+            <h1>5-4-1</h1>
+            <p>
+                Formasi yang sangat defensif dengan lima pemain belakang.
+                Biasanya digunakan saat menghadapi lawan yang lebih kuat
+                atau saat ingin mempertahankan keunggulan.
+            </p>
+        </div>
+
+        <div class="formasi">
+            <h1>5-3-2</h1>
+            <p>
+                Menggunakan lima bek dan dua striker.
+                Wing-back memiliki peran penting karena harus membantu
+                pertahanan sekaligus serangan.
+            </p>
+        </div>
+
+        <div class="formasi">
+            <h1>3-5-2</h1>
+            <p>
+                Formasi yang kuat di lini tengah dengan lima gelandang.
+                Cocok untuk tim yang ingin mendominasi penguasaan bola dan
+                mengontrol jalannya pertandingan.
+            </p>
+        </div>
+
+        <div class="formasi">
+            <h1>3-4-2-1</h1>
+            <p>
+                Menggunakan dua gelandang serang di belakang striker.
+                Formasi ini memberikan kreativitas tinggi dalam membangun serangan.
+            </p>
+        </div>
+
+        <div class="formasi">
+            <h1>3-4-1-2</h1>
+            <p>
+                Memiliki satu playmaker di belakang dua penyerang.
+                Sangat cocok untuk tim yang memiliki gelandang kreatif.
+            </p>
+        </div>
+
+        <div class="formasi">
+            <h1>4-3-2-1 (Christmas Tree)</h1>
+            <p>
+                Dijuluki Christmas Tree karena bentuk susunan pemainnya.
+                Formasi ini terkenal digunakan oleh AC Milan di era Carlo Ancelotti.
+            </p>
+        </div>
+
+        <div class="formasi">
+            <h1>4-6-0</h1>
+            <p>
+                Formasi tanpa striker murni.
+                Pemain depan bergerak bebas untuk membingungkan pertahanan lawan.
+                Pernah digunakan oleh Timnas Spanyol dan Barcelona.
+            </p>
+        </div>
+
+        <div class="formasi">
+            <h1>2-3-5</h1>
+            <p>
+                Salah satu formasi tertua dalam sejarah sepak bola.
+                Menggunakan lima penyerang sehingga sangat ofensif,
+                tetapi lemah dalam pertahanan.
+            </p>
+        </div>
+
+        <div class="formasi">
+            <h1>WM (3-2-2-3)</h1>
+            <p>
+                Formasi klasik yang diperkenalkan oleh Herbert Chapman.
+                Menjadi salah satu dasar perkembangan taktik sepak bola modern.
+            </p>
+        </div>
+
+        <div class="formasi">
+            <h1>4-4-1-1</h1>
+            <p>
+                Menggunakan satu striker utama dan satu second striker.
+                Cocok untuk serangan balik cepat dan permainan yang seimbang.
+            </p>
+        </div>
+
+        <div class="formasi">
+            <h1>3-3-3-1</h1>
+            <p>
+                Formasi yang terkenal digunakan Marcelo Bielsa.
+                Mengutamakan pressing tinggi, pergerakan cepat,
+                dan penguasaan bola yang agresif.
+            </p>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Web Sepak Bola | Dibuat oleh Zaky</p>
+</footer>
+
+</body>
+</html>

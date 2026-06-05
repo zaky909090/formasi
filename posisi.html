@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Posisi di Sepak Bola</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#2e7d32;
+    color:#333;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+header{
+    background:#1a237e;
+    color:white;
+    padding:25px;
+    text-align:center;
+}
+
+nav{
+    background:#fffdd0;
+    padding:15px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:black;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#1a237e;
+}
+
+.container{
+    width:100%;
+    max-width:1100px;
+    margin:auto;
+    padding:20px;
+}
+
+.content{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.content h1{
+    text-align:center;
+    color:#1a237e;
+    margin-bottom:25px;
+}
+
+.posisi{
+    background:#f8f9fa;
+    border-left:6px solid #1a237e;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+}
+
+.posisi h2{
+    color:#1a237e;
+    margin-bottom:10px;
+}
+
+.posisi p{
+    line-height:1.8;
+    text-align:justify;
+}
+
+.diagram{
+    background:#eef3ff;
+    padding:15px;
+    border-radius:10px;
+    margin-top:20px;
+    text-align:center;
+    font-weight:bold;
+}
+
+footer{
+    background:#fffdd0;
+    text-align:center;
+    padding:20px;
+    margin-top:auto;
+}
+
+@media(max-width:768px){
+    nav ul{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>⚽ Posisi Pemain Sepak Bola ⚽</h1>
+    <p>Mengenal tugas dan peran setiap posisi dalam tim</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="formasi.html">Formasi</a></li>
+        <li><a href="gaya_main.html">Gaya Permainan</a></li>
+        <li><a href="posisi.html">Posisi Pemain</a></li>
+        <li><a href="developer.html">Developer</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+
+    <div class="content">
+
+        <h1>Posisi dalam Sepak Bola</h1>
+
+        <div class="posisi">
+            <h2>🧤 Kiper (Goalkeeper)</h2>
+            <p>
+                Kiper adalah pemain yang bertugas menjaga gawang agar tidak kebobolan.
+                Posisi ini merupakan garis pertahanan terakhir dalam tim.
+                Kiper memiliki hak khusus menggunakan tangan di dalam kotak penalti.
+            </p>
+            <p>
+                Contoh pemain: Thibaut Courtois, Iker Casillas,
+                Maarten Paes, dan Nadeo Argawinata.
+            </p>
+        </div>
+
+        <div class="posisi">
+            <h2>🛡️ Bek Tengah (Center Back)</h2>
+            <p>
+                Bek tengah bertugas menjaga area pertahanan di depan kiper.
+                Mereka harus kuat dalam duel udara, tekel, dan membaca permainan lawan.
+            </p>
+            <p>
+                Contoh pemain: Antonio Rüdiger, Rúben Dias,
+                Sergio Ramos, Pepe, dan Harry Maguire.
+            </p>
+        </div>
+
+        <div class="posisi">
+            <h2>🏃 Bek Sayap (Full Back)</h2>
+            <p>
+                Bek sayap bermain di sisi kanan atau kiri pertahanan.
+                Selain bertahan, mereka juga membantu serangan melalui umpan silang
+                dan overlap ke daerah lawan.
+            </p>
+            <p>
+                Contoh pemain: Aaron Wan-Bissaka, Diogo Dalot,
+                Calvin Verdonk, Kevin Diks, dan Dony Tri Pamungkas.
+            </p>
+        </div>
+
+        <div class="posisi">
+            <h2>⚓ Gelandang Jangkar (Defensive Midfielder)</h2>
+            <p>
+                Gelandang jangkar bertugas melindungi lini belakang dan memutus serangan lawan.
+                Posisi ini juga menjadi penghubung antara bek dan gelandang lainnya.
+            </p>
+            <p>
+                Contoh pemain: Casemiro, N'Golo Kanté,
+                Denis Zakaria, Thom Haye, dan Ivar Jenner.
+            </p>
+        </div>
+
+        <div class="posisi">
+            <h2>🎯 Gelandang Tengah (Central Midfielder)</h2>
+            <p>
+                Gelandang tengah bertugas mengatur tempo permainan,
+                mengalirkan bola dari belakang ke depan, dan membantu pertahanan maupun serangan.
+            </p>
+            <p>
+                Contoh pemain: Toni Kroos, Federico Valverde,
+                Christian Eriksen, dan Adam Alis.
+            </p>
+        </div>
+
+        <div class="posisi">
+            <h2>✨ Gelandang Serang (Attacking Midfielder)</h2>
+            <p>
+                Gelandang serang bermain di belakang penyerang.
+                Tugasnya menciptakan peluang, memberikan assist,
+                dan terkadang mencetak gol dari lini kedua.
+            </p>
+            <p>
+                Contoh pemain: Bruno Fernandes,
+                Mason Mount, Arda Güler, dan Matheus Cunha.
+            </p>
+        </div>
+
+        <div class="posisi">
+            <h2>⚡ Penyerang Sayap (Winger)</h2>
+            <p>
+                Penyerang sayap bermain di sisi kiri atau kanan lapangan.
+                Mereka sering melakukan dribel, menusuk ke dalam,
+                memberikan umpan silang, atau mencetak gol.
+            </p>
+            <p>
+                Contoh pemain: Lamine Yamal,
+                Neymar Jr, Witan Sulaeman,
+                Yakob Sayuri, dan Stefano Lilipaly.
+            </p>
+        </div>
+
+        <div class="posisi">
+            <h2>⚽ Penyerang Tengah (Striker)</h2>
+            <p>
+                Penyerang tengah adalah ujung tombak tim.
+                Tugas utamanya mencetak gol dan memanfaatkan peluang yang dibuat rekan setim.
+            </p>
+            <p>
+                Contoh pemain: Cristiano Ronaldo,
+                Ronaldo Nazário, Eric Cantona,
+                Boaz Solossa, dan Felipe Cadenazzi.
+            </p>
+        </div>
+
+        <div class="diagram">
+<pre>
+        ST
+
+LW              RW
+
+        AMF
+
+    CM       CM
+
+        DMF
+
+LB   CB   CB   RB
+
+        GK
+</pre>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Web Sepak Bola | Dibuat oleh Zaky</p>
+</footer>
+
+</body>
+</html>
